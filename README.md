@@ -1,5 +1,6 @@
 my strawpage is right [here](https://brainzconsumer.straw.page)<br/>
-<img width="364" height="378" alt="haibane-renmei" src="https://gist.github.com/user-attachments/assets/80549ce8-d14c-4595-9d76-2c8008ed33c9" />
+<img width="364" height="378" alt="haibane-renmei" src="https://github.com/user-attachments/assets/c865dd79-c183-4ef1-9fb4-caaea98cd249" />
+
 
 <!--
 **brainzconsumer/brainzconsumer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
